@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FBS, Financieel Beheer Systeem</title>
-<meta name="description" content="FBS, het Financieel Beheer Systeem, is een Nederlandstalig programma voor je eigen financiën. Je leest je bankafschriften in en FBS maakt er een overzicht van. Alles blijft op je eigen computer.">
+<title>FBS: gratis huishoudboekje voor je bankafschriften</title>
+<meta name="description" content="Gratis huishoudboekje voor Windows en macOS: lees je bankafschriften in en FBS maakt er een overzicht van. Alles blijft op je eigen computer.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='40' y2='40' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%235c7cfa'/%3E%3Cstop offset='100%25' stop-color='%239b6ffa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='1' y='1' width='38' height='38' rx='10' fill='url(%23g)'/%3E%3Crect x='8' y='22' width='6' height='10' rx='1.5' fill='white' opacity='0.7'/%3E%3Crect x='17' y='16' width='6' height='16' rx='1.5' fill='white' opacity='0.85'/%3E%3Crect x='26' y='10' width='6' height='22' rx='1.5' fill='white'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="assets/fbs-icoon.png">
 <link rel="canonical" href="https://fbs.section-labs.nl/">
@@ -20,6 +20,27 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Opnamen van FBS: het overzicht per categorie, Balans Potjes, de transacties en de grafiek van het spaargeld">
 <meta name="twitter:card" content="summary_large_image">
+<!-- Gestructureerde gegevens voor zoekmachines: dit is een gratis app voor Windows en macOS. Geen
+     versienummer (dat zou na elke uitgave verouderen) en geen beoordelingen. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "FBS, Financieel Beheer Systeem",
+  "alternateName": "FBS",
+  "description": "Gratis Nederlandstalig huishoudboekje en budgetprogramma: bankafschriften inlezen, transacties indelen in categorieën, potjes en budgetten bijhouden. Alles blijft op je eigen computer.",
+  "url": "https://fbs.section-labs.nl/",
+  "downloadUrl": "https://github.com/NLSection/FBS-App-Client/releases/latest",
+  "image": "https://fbs.section-labs.nl/assets/voorvertoning.jpg",
+  "screenshot": "https://fbs.section-labs.nl/assets/overzicht-categorie.png",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Windows, macOS",
+  "inLanguage": "nl",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "publisher": { "@type": "Organization", "name": "Section Labs", "url": "https://section-labs.nl/" }
+}
+</script>
 <style>
   /* Kleuren uit de app zelf (donker is de standaard, net als de opnamen). */
   :root {
@@ -316,7 +337,7 @@
 <main>
   <div class="wrap held">
     <h1>Grip op je geld,<br>zonder spreadsheet-goeroe te zijn.</h1>
-    <p>FBS, het Financieel Beheer Systeem, is een Nederlandstalig programma voor je eigen financiën. Je leest je bankafschriften in, en FBS maakt daar een overzicht van. Alles blijft op je eigen computer staan.</p>
+    <p>FBS, het Financieel Beheer Systeem, is een Nederlandstalig huishoudboekje voor je eigen financiën. Je leest je bankafschriften in, en FBS maakt daar een overzicht van. Alles blijft op je eigen computer staan.</p>
     <div class="knoppen">
       <a class="knop knop-hoofd" id="dl-windows" href="https://github.com/NLSection/FBS-App-Client/releases/latest"><span class="knop-regel"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623"/></svg>Download voor Windows</span><span class="knop-versie"></span></a>
       <a class="knop knop-hoofd" id="dl-macos" href="https://github.com/NLSection/FBS-App-Client/releases/latest"><span class="knop-regel"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download voor macOS</span><span class="knop-versie"></span></a>
