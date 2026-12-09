@@ -108,7 +108,9 @@ Je huur, je verzekeringen, je abonnementen: FBS weet welke er elke maand horen
 te komen, en laat zien welke al binnen zijn en welke nog niet. Wijkt een bedrag
 af van eerdere maanden, dan zie je dat meteen. In Budgetbeheer rekent de
 Budgetadviseur uit of je budgetten nog kloppen met wat er werkelijk binnenkomt
-en uitgaat.
+en uitgaat. Bovenaan staan totalenblokken die je zelf samenstelt: per blok kies
+je wat het telt, hoe breed het is en of de statusbalk van kleur verandert naar
+hoe vol hij is.
 
 ![Vaste posten](assets/vaste-posten.png)
 
@@ -136,8 +138,9 @@ soorten blaadjes:
   of een kleur.
 - **Afvinklijstje:** wat je nog moet regelen. Wat klaar is, vink je af.
 - **Voorschot:** geld dat je voor iemand voorschiet of dat iemand voor jou
-  voorschoot, ook voor meer mensen tegelijk. Je ziet wie al heeft terugbetaald en
-  hoeveel er nog openstaat, ook per potje.
+  voorschoot, ook voor meer mensen tegelijk. Je kiest de boekingen op
+  Transacties en ziet per boeking wie al heeft terugbetaald en hoeveel er nog
+  openstaat, ook per potje.
 - **Lening:** met rente, looptijd en aflosvorm. FBS rekent het maandbedrag uit en
   laat zien wanneer de lening is afbetaald.
 
@@ -170,17 +173,16 @@ een voorschot of lening (met een indeelregel eraan tellen de volgende
 vanzelf mee), en een groot venster om in te schrijven, met vet, lijstjes,
 letterkleur en markeren.
 
-### Nieuw in 0.14.8
+### Nieuw in 0.15.4
 
-- **Overal hetzelfde bedrag.** Het Dashboard, Vaste Posten, Potjes & Budgetten,
-  de totalenblokken en de meldingen rekenen met dezelfde maand en dezelfde
-  regels, en zeggen het als een bedrag niet uit te rekenen was.
-- **Snel aan de slag.** Na het aanzetten van de computer staat FBS in een paar
-  seconden klaar, en pagina's zijn na een wijziging tot drie keer zo snel
-  bijgewerkt.
-- **Niets raakt kwijt.** Back-ups worden gecontroleerd voordat ze iets
-  vervangen, je zet back-ups van gewiste administraties terug, en een notitie
-  vraagt eerst voordat je wijzigingen weggooit.
+- **Een voorschot tot op de cent.** Kies de boekingen van een voorschot op
+  Transacties, koppel de terugbetaling of de omboeking die het rechtzette, en
+  zie per boeking wat er nog openstaat.
+- **Elke boeking bij het goede potje.** Geld van of naar een rekening buiten FBS
+  zet je met de hand onder Omboekingen bij een potje, ook per deel van een
+  gesplitste boeking.
+- **Totalenblokken naar jouw smaak.** Kies per blok hoe breed het is, en laat de
+  statusbalk van kleur veranderen naar hoe vol hij is.
 
 ---
 
