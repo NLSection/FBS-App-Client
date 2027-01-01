@@ -68,8 +68,8 @@ Een potje is geld dat je apart zet voor iets: de auto, boodschappen, uitjes. Dat
 kan een echte spaarrekening zijn, of alleen een bedrag dat je op papier opzij
 zet. FBS houdt bij wat er werkelijk in zit en wat je er deze maand nog van over
 hebt. Hoeveel je per maand naar een potje overmaakt, zie je op het Dashboard:
-kies bij de maanden *Alle*, dan laat de kolom Gemiddeld per maand zien wat je
-gemiddeld uitgeeft.
+kies bij de maanden *Jaaroverzicht*, dan zie je per potje wat je gemiddeld
+uitgeeft, wat je inlegt en of dat genoeg is.
 
 ![Potjes en budgetten](assets/potjes-budgetten.png)
 
@@ -106,7 +106,8 @@ eronder, zodat je kunt zien waar een bedrag vandaan komt.
 
 Je huur, je verzekeringen, je abonnementen: FBS weet welke er elke maand horen
 te komen, en laat zien welke al binnen zijn en welke nog niet. Wijkt een bedrag
-af van eerdere maanden, dan zie je dat meteen. In Budgetbeheer rekent de
+af van eerdere maanden, dan zie je dat meteen. Komt een post niet elke maand,
+dan laat je maanden overslaan en geldt hij daar niet als gemist. In Budgetbeheer rekent de
 Budgetadviseur uit of je budgetten nog kloppen met wat er werkelijk binnenkomt
 en uitgaat. Bovenaan staan totalenblokken die je zelf samenstelt: per blok kies
 je wat het telt, hoe breed het is en of de statusbalk van kleur verandert naar
@@ -117,8 +118,8 @@ hoe vol hij is.
 ### Regels die meegroeien
 
 Alles wat je ooit hebt ingedeeld staat bij elkaar in één overzicht. Je kunt er
-altijd iets in bijstellen, en die wijziging werkt door naar de boekingen die er
-al bij hoorden. Verwijder je een regel, dan deelt FBS zijn boekingen opnieuw in.
+altijd iets in bijstellen. Voeg je een regel toe, of wijzig of verwijder je er
+een, dan zie je eerst welke boekingen veranderen en kies je zelf welke meegaan.
 
 ![Indeelregels](assets/categorisatieregels.png)
 
@@ -173,16 +174,14 @@ een voorschot of lening (met een indeelregel eraan tellen de volgende
 vanzelf mee), en een groot venster om in te schrijven, met vet, lijstjes,
 letterkleur en markeren.
 
-### Nieuw in 0.15.4
+### Nieuw in 0.16.6
 
-- **Een voorschot tot op de cent.** Kies de boekingen van een voorschot op
-  Transacties, koppel de terugbetaling of de omboeking die het rechtzette, en
-  zie per boeking wat er nog openstaat.
-- **Elke boeking bij het goede potje.** Geld van of naar een rekening buiten FBS
-  zet je met de hand onder Omboekingen bij een potje, ook per deel van een
-  gesplitste boeking.
-- **Totalenblokken naar jouw smaak.** Kies per blok hoe breed het is, en laat de
-  statusbalk van kleur veranderen naar hoe vol hij is.
+- **Zie of je potjes kloppen.** Het Jaaroverzicht laat per potje zien wat je
+  uitgeeft, wat je inlegt en of dat genoeg is.
+- **Vooraf zien wat er verandert.** Wijzig je een indeelregel, dan zie je eerst
+  welke boekingen meegaan en kies je ze zelf.
+- **Vaste posten in hun eigen ritme.** Een post die niet elke maand komt, laat je
+  maanden overslaan zonder dat FBS hem mist.
 
 ---
 
